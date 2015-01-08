@@ -26,3 +26,25 @@ I want basic notifications for things like errors, daily statistics, etc.
 I'm leaving this one vague because it's one of the easier issues to solve server side with existing tools.
 
 There are ways to do some of these by using existing tools like (Monit, Munin, Supervisord). Either way it would be nice to have some of these features manageable from Keter (or at least some level of integration).
+
+
+### Useful examples
+
+I think we can have some example bundles which provide really useful functionality out of the box. Some ideas I've been playing with on my own servers are:
+
+- `apt-cacher-ng` proxy. https://www.unix-ag.uni-kl.de/~bloch/acng/html/
+
+apt-cacher-ng is a package manager proxy which can handle and several different environments including Debian, Arch Linux, Cygwin, among others.
+
+
+### Test Suites
+
+More comprehensive test suites.
+
+### User Manuals
+
+Use `pandoc` to transform README.md to man page.
+
+e.g. `pandoc --standalone --to=man --output=doc/man/keter.1 README.md`
+
+
