@@ -5,6 +5,25 @@ Discussed in more detail here:
 https://github.com/snoyberg/keter/issues/67
 
 
+### Advanced SSL Settings
+
+It would be nice to have support for advanced ssl settings including cache and keep alive configurations. An example nginx configuration looks like:
+
+```
+# outside server block
+ssl_session_cache  builtin:1000  shared:SSL:10m;
+keepalive_timeout 120;	# 120 second keep alive
+
+[..]
+# Misc settings
+ssl_certificate      /etc/nginx/ssl/mycert.pem;
+ssl_certificate_key  /etc/nginx/ssl/mycert.key;
+ssl_protocols        SSLv3 TLSv1 TLSv1.1 TLSv1.2;	# default on newer versions
+ssl_ciphers          ECDHE-RSA-AES256-GCM-SHA384:ECDHE-RSA-AES128-GCM-SHA256:ECDHE-RSA-RC4-SHA:ECDHE-RSA-AES128-SHA:RC4-SHA:RC4-MD5:ECDHE-RSA-AES256-SHA:AES256-SHA:ECDHE-RSA-DES-CBC3-SHA:DES-CBC3-SHA:AES128-SHA;
+ssl_prefer_server_ciphers on;
+```
+
+
 ### Memory usage
 
 I have done some preliminary EKG integration but also I stumbled upon the following discussion:
