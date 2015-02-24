@@ -5,6 +5,11 @@ Discussed in more detail here:
 https://github.com/snoyberg/keter/issues/67
 
 
+### Rate Limiting and Throttling.
+
+Configuration for throttling and rate-limiting. There is https://github.com/creichert/wai-middlware-throttle but it is still a new middleware and needs more thorough testing.
+
+
 ### Advanced SSL Settings
 
 It would be nice to have support for advanced ssl settings including cache and keep alive configurations. An example nginx configuration looks like:
