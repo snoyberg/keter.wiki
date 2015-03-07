@@ -5,21 +5,6 @@ Discussed in more detail here:
 https://github.com/snoyberg/keter/issues/67
 
 
-### Example Requests
-
-#### Private Hackage (Stackage??) Instance
-
-Use https://github.com/haskell/hackage-server and mirroring capabilities to run an autonomous Hackage instance
-
-
-#### `git-annex` integration (or example)
-
-Some production environments are very limiting with Docker and opening multiple incoming PORTS.
-
-For example, Amazon Elastic Beanstalk only allows a single incoming PORT (80 or 22) to be open. This prevents
-
-One neat option would be to use `git-annex` in some way to "pull" the bundles down to the Keter instance on a schedule or command.
-
 ### Rate Limiting and Throttling
 
 Configuration for throttling and rate-limiting. There is https://github.com/creichert/wai-middlware-throttle but it is still a new middleware and needs more thorough testing.
