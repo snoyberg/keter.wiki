@@ -7,7 +7,7 @@ Use https://github.com/haskell/hackage-server and mirroring capabilities to run 
 
 ### Integration with `git-annex` for bundle management
 
-### Use-Case
+##### Use-Case
 
 Some production environments are very limiting with Docker and opening multiple incoming PORTS.
 
