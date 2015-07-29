@@ -58,6 +58,16 @@ There are ways to do some of these by using existing tools like (Monit, Munin, S
 
 Startup and Shutdown Hooks. See https://github.com/snoyberg/keter/issues/114
 
+For a quick and hacky app shutdown hook, you can use a wrapper script. This is an example which copies app profiling to a persistent directory:
+
+```
+#!/bin/bash
+./web +RTS -N12 -p -hc &
+webPID=$!
+trap "export dir=/var/profiles/`date '+%F-%T'`; echo \$dir; mkdir \$dir;  mv *.prof *.hp \$dir; kill $webPID" SIGTERM SIGINT
+wait $webPID
+```
+
 ### Useful examples
 
 I think we can have some example bundles which provide really useful functionality out of the box. Some ideas I've been playing with on my own servers are:
