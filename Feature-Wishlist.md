@@ -54,6 +54,9 @@ I'm leaving this one vague because it's one of the easier issues to solve server
 
 There are ways to do some of these by using existing tools like (Monit, Munin, Supervisord). Either way it would be nice to have some of these features manageable from Keter (or at least some level of integration).
 
+### Custom Hooks
+
+Startup and Shutdown Hooks. See https://github.com/snoyberg/keter/issues/114
 
 ### Useful examples
 
